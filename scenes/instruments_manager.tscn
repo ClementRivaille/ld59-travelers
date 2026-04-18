@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://c136c6ggiseny"]
+
+[ext_resource type="Script" uid="uid://ck8547l55gjcm" path="res://scripts/instruments_manager.gd" id="1_8bp5r"]
+[ext_resource type="Script" uid="uid://2ag1petdt53" path="res://addons/SimpleSampler/sampler_instrument.gd" id="1_llfom"]
+[ext_resource type="Script" uid="uid://dtpmtwvvk0ac7" path="res://addons/SimpleSampler/sample_resource.gd" id="2_8bp5r"]
+[ext_resource type="AudioStream" uid="uid://c7v6gg0jjgjxb" path="res://assets/instruments/sawtooth_A440.ogg" id="3_7r0ei"]
+
+[sub_resource type="Resource" id="Resource_vqkvv"]
+script = ExtResource("2_8bp5r")
+stream = ExtResource("3_7r0ei")
+tone = "A"
+metadata/_custom_type_script = "uid://dtpmtwvvk0ac7"
+
+[node name="InstrumentsManager" type="Node2D" unique_id=608877564]
+script = ExtResource("1_8bp5r")
+
+[node name="PlayerInstrument" type="AudioStreamPlayer" parent="." unique_id=2046218140]
+bus = &"PlayerInst"
+script = ExtResource("1_llfom")
+max_notes = 6
+samples = Array[ExtResource("2_8bp5r")]([SubResource("Resource_vqkvv")])
+env_sustain = 0.1
+env_release = 1.5
+metadata/_custom_type_script = "uid://2ag1petdt53"
