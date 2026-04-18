@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cmxuvdcf3yh3t"]
+
+[ext_resource type="Script" uid="uid://c0uiv3dhjsukv" path="res://scripts/click_detector.gd" id="1_ig7tw"]
+
+[node name="Main" type="Node2D" unique_id=2146862201]
+
+[node name="ClickDetector" type="Node2D" parent="." unique_id=1052762106]
+position = Vector2(640, 360)
+script = ExtResource("1_ig7tw")
+
+[node name="ColorRect" type="ColorRect" parent="ClickDetector" unique_id=1468931016]
+offset_left = -20.0
+offset_top = -15.0
+offset_right = 20.0
+offset_bottom = 25.0
